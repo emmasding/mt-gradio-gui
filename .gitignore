@@ -1,0 +1,21 @@
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Gradio runtime files
+.gradio/
+*.pem
+
+# Virtual environments
+.venv/
+venv/
+
+# Translated output written by the app
+translated_*
+target_file_*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
